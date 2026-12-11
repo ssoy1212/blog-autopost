@@ -1,0 +1,47 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans KR, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b4a40"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#f7f4ec"/>
+  <text x="400" y="42" font-size="24" font-weight="bold" fill="#3b4a40" text-anchor="middle">사라지는 행성: 궤도가 기울면 보이지 않는다</text>
+
+  <!-- 패널 A -->
+  <rect x="30" y="70" width="340" height="290" rx="12" fill="none" stroke="#c9b79c" stroke-width="2"/>
+  <text x="200" y="105" font-size="18" font-weight="bold" fill="#3b4a40" text-anchor="middle">과거: 별 앞을 지나감</text>
+  <line x1="63" y1="235" x2="226" y2="235" stroke="#8a9a8e" stroke-width="2" stroke-dasharray="6 5"/>
+  <ellipse cx="205" cy="235" rx="100" ry="14" fill="none" stroke="#8a9a8e" stroke-width="2"/>
+  <circle cx="205" cy="235" r="24" fill="#c9b79c"/>
+  <circle cx="105" cy="235" r="10" fill="#7d9a82"/>
+  <circle cx="55" cy="235" r="8" fill="#f7f4ec" stroke="#3b4a40" stroke-width="2"/>
+  <text x="55" y="270" font-size="16" fill="#3b4a40" text-anchor="middle">지구</text>
+  <text x="115" y="205" font-size="16" fill="#3b4a40" text-anchor="middle">행성</text>
+  <text x="205" y="285" font-size="16" fill="#3b4a40" text-anchor="middle">별</text>
+  <text x="200" y="335" font-size="16" fill="#3b4a40" text-anchor="middle">시선과 궤도가 한 평면에 놓임</text>
+
+  <!-- 가운데 화살표 -->
+  <line x1="378" y1="215" x2="422" y2="215" stroke="#3b4a40" stroke-width="3" marker-end="url(#ah)"/>
+
+  <!-- 패널 B -->
+  <rect x="430" y="70" width="340" height="290" rx="12" fill="none" stroke="#c9b79c" stroke-width="2"/>
+  <text x="600" y="105" font-size="18" font-weight="bold" fill="#3b4a40" text-anchor="middle">앞으로: 별 앞을 못 지남</text>
+  <line x1="463" y1="235" x2="576" y2="235" stroke="#8a9a8e" stroke-width="2" stroke-dasharray="6 5"/>
+  <ellipse cx="600" cy="235" rx="100" ry="14" fill="none" stroke="#8a9a8e" stroke-width="2" transform="rotate(40 600 235)"/>
+  <circle cx="600" cy="235" r="24" fill="#c9b79c"/>
+  <circle cx="523" cy="171" r="10" fill="#7d9a82"/>
+  <circle cx="455" cy="235" r="8" fill="#f7f4ec" stroke="#3b4a40" stroke-width="2"/>
+  <text x="455" y="270" font-size="16" fill="#3b4a40" text-anchor="middle">지구</text>
+  <text x="523" y="150" font-size="16" fill="#3b4a40" text-anchor="middle">행성</text>
+  <text x="600" y="285" font-size="16" fill="#3b4a40" text-anchor="middle">별</text>
+
+  <!-- 보이지 않는 이웃 -->
+  <circle cx="710" cy="165" r="14" fill="none" stroke="#7d9a82" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <text x="705" y="136" font-size="16" fill="#3b4a40" text-anchor="middle">보이지 않는 이웃</text>
+  <line x1="702" y1="185" x2="664" y2="240" stroke="#3b4a40" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="700" y="225" font-size="16" fill="#3b4a40">중력</text>
+
+  <text x="600" y="335" font-size="16" fill="#3b4a40" text-anchor="middle">궤도가 기울어 시선에서 벗어남</text>
+
+  <text x="400" y="400" font-size="17" fill="#3b4a40" text-anchor="middle">이웃의 중력이 궤도를 기울이면, 행성은 수십 년간 식 관측에서 사라진다</text>
+</svg>
