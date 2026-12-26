@@ -1,0 +1,79 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans KR, sans-serif">
+  <rect width="800" height="450" fill="#f7f4ec"/>
+  <text x="400" y="38" font-size="22" font-weight="bold" fill="#3b4a40" text-anchor="middle">리틀 레드 닷은 구상성단의 탄생 현장일까?</text>
+
+  <!-- 패널 1 -->
+  <rect x="30" y="60" width="230" height="320" rx="14" fill="none" stroke="#8a9a8e" stroke-width="2"/>
+  <text x="145" y="95" font-size="18" font-weight="bold" fill="#3b4a40" text-anchor="middle">① 웹이 본 모습</text>
+  <circle cx="145" cy="185" r="30" fill="none" stroke="#c9b79c" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="145" cy="185" r="12" fill="#c9b79c"/>
+  <text x="145" y="285" font-size="16" fill="#3b4a40" text-anchor="middle">초기 우주에서 보인</text>
+  <text x="145" y="309" font-size="16" fill="#3b4a40" text-anchor="middle">작고 붉은 점들</text>
+  <text x="145" y="345" font-size="16" fill="#3b4a40" text-anchor="middle">정체는 아직 수수께끼</text>
+
+  <!-- 화살표 1 -->
+  <line x1="264" y1="220" x2="282" y2="220" stroke="#8a9a8e" stroke-width="3"/>
+  <polygon points="282,213 294,220 282,227" fill="#8a9a8e"/>
+
+  <!-- 패널 2 -->
+  <rect x="285" y="60" width="230" height="320" rx="14" fill="none" stroke="#8a9a8e" stroke-width="2"/>
+  <text x="400" y="95" font-size="18" font-weight="bold" fill="#3b4a40" text-anchor="middle">② 새로운 가설</text>
+  <circle cx="400" cy="178" r="52" fill="none" stroke="#8a9a8e" stroke-width="2" stroke-dasharray="5 4"/>
+  <g fill="#c9b79c">
+    <circle cx="372" cy="160" r="4"/>
+    <circle cx="388" cy="196" r="4"/>
+    <circle cx="420" cy="150" r="4"/>
+    <circle cx="436" cy="190" r="4"/>
+    <circle cx="404" cy="214" r="4"/>
+    <circle cx="368" cy="188" r="4"/>
+    <circle cx="430" cy="168" r="4"/>
+    <circle cx="396" cy="142" r="4"/>
+    <circle cx="414" cy="198" r="4"/>
+  </g>
+  <g fill="#7d9a82">
+    <circle cx="398" cy="172" r="9"/>
+    <circle cx="378" cy="176" r="7"/>
+    <circle cx="418" cy="178" r="8"/>
+  </g>
+  <text x="400" y="258" font-size="16" fill="#7d9a82" text-anchor="middle">큰 점 = 매우 무거운 별</text>
+  <text x="400" y="294" font-size="16" fill="#3b4a40" text-anchor="middle">형성 중인 구상성단</text>
+  <text x="400" y="318" font-size="16" fill="#3b4a40" text-anchor="middle">매우 무거운 별들이</text>
+  <text x="400" y="342" font-size="16" fill="#3b4a40" text-anchor="middle">빛을 내는 것일 수 있음</text>
+
+  <!-- 화살표 2 -->
+  <line x1="519" y1="220" x2="537" y2="220" stroke="#8a9a8e" stroke-width="3"/>
+  <polygon points="537,213 549,220 537,227" fill="#8a9a8e"/>
+
+  <!-- 패널 3 -->
+  <rect x="540" y="60" width="230" height="320" rx="14" fill="none" stroke="#8a9a8e" stroke-width="2"/>
+  <text x="655" y="95" font-size="18" font-weight="bold" fill="#3b4a40" text-anchor="middle">③ 오늘의 우주</text>
+  <circle cx="655" cy="185" r="48" fill="none" stroke="#8a9a8e" stroke-width="2"/>
+  <g fill="#7d9a82">
+    <circle cx="655" cy="185" r="4"/>
+    <circle cx="643" cy="176" r="4"/>
+    <circle cx="667" cy="177" r="4"/>
+    <circle cx="645" cy="196" r="4"/>
+    <circle cx="666" cy="196" r="4"/>
+    <circle cx="655" cy="168" r="4"/>
+    <circle cx="655" cy="203" r="4"/>
+    <circle cx="633" cy="186" r="4"/>
+    <circle cx="677" cy="186" r="4"/>
+    <circle cx="640" cy="158" r="3"/>
+    <circle cx="672" cy="160" r="3"/>
+    <circle cx="638" cy="212" r="3"/>
+    <circle cx="674" cy="210" r="3"/>
+    <circle cx="655" cy="150" r="3"/>
+    <circle cx="655" cy="220" r="3"/>
+  </g>
+  <text x="655" y="285" font-size="16" fill="#3b4a40" text-anchor="middle">오래된 구상성단으로</text>
+  <text x="655" y="309" font-size="16" fill="#3b4a40" text-anchor="middle">자리 잡은 모습</text>
+  <text x="655" y="345" font-size="16" fill="#3b4a40" text-anchor="middle">옛 별의 특이한 성분</text>
+  <text x="655" y="366" font-size="16" fill="#3b4a40" text-anchor="middle">설명의 단서</text>
+
+  <!-- 시간 축 -->
+  <text x="400" y="404" font-size="16" fill="#3b4a40" text-anchor="middle">점들이 사라진 듯 보이는 이유와도 연결</text>
+  <line x1="130" y1="422" x2="690" y2="422" stroke="#8a9a8e" stroke-width="2"/>
+  <polygon points="690,416 702,422 690,428" fill="#8a9a8e"/>
+  <text x="30" y="428" font-size="16" fill="#3b4a40">초기 우주</text>
+  <text x="770" y="428" font-size="16" fill="#3b4a40" text-anchor="end">현재</text>
+</svg>
