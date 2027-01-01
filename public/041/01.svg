@@ -1,0 +1,50 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="블랙홀 주위를 도는 별의 궤도로 중력 이론을 시험하는 개념도">
+  <rect x="0" y="0" width="800" height="450" fill="#f7f4ec"/>
+
+  <text x="400" y="46" font-family="Noto Sans KR, sans-serif" font-size="24" font-weight="700" fill="#3b4a40" text-anchor="middle">블랙홀 곁을 도는 별로 중력 이론 시험하기</text>
+
+  <!-- 상대론 예측 궤도(회전) -->
+  <ellipse cx="240" cy="250" rx="170" ry="85" fill="none" stroke="#c9b79c" stroke-width="3" stroke-dasharray="8 6" transform="rotate(-12 387 250)"/>
+  <!-- 같은 타원 궤도 -->
+  <ellipse cx="240" cy="250" rx="170" ry="85" fill="none" stroke="#8a9a8e" stroke-width="3"/>
+
+  <!-- 블랙홀 -->
+  <circle cx="387" cy="250" r="16" fill="none" stroke="#c9b79c" stroke-width="4"/>
+  <circle cx="387" cy="250" r="9" fill="#3b4a40"/>
+  <text x="387" y="288" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40" text-anchor="middle">우리 은하 중심</text>
+  <text x="387" y="308" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40" text-anchor="middle">초대질량 블랙홀</text>
+
+  <!-- 별 -->
+  <circle cx="168" cy="173" r="8" fill="#7d9a82"/>
+  <text x="168" y="150" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40" text-anchor="middle">새로 발견된 별</text>
+
+  <!-- 근점 -->
+  <circle cx="410" cy="250" r="4" fill="#7d9a82"/>
+  <text x="424" y="236" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40">가장 가까운</text>
+  <text x="424" y="258" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40">지점</text>
+
+  <!-- 범례 -->
+  <line x1="40" y1="386" x2="84" y2="386" stroke="#8a9a8e" stroke-width="3"/>
+  <text x="96" y="392" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40">같은 타원이 반복되는 궤도</text>
+  <line x1="40" y1="416" x2="84" y2="416" stroke="#c9b79c" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="96" y="422" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40">타원이 조금씩 회전하는 궤도</text>
+
+  <!-- 오른쪽 설명 단계 -->
+  <rect x="520" y="80" width="260" height="84" rx="10" fill="#ffffff" stroke="#7d9a82" stroke-width="2"/>
+  <text x="536" y="110" font-family="Noto Sans KR, sans-serif" font-size="17" font-weight="700" fill="#3b4a40">① 극한 환경의 별</text>
+  <text x="536" y="138" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40">블랙홀 곁을 빠르게 돈다</text>
+
+  <polygon points="640,168 660,168 650,182" fill="#7d9a82"/>
+
+  <rect x="520" y="184" width="260" height="84" rx="10" fill="#ffffff" stroke="#7d9a82" stroke-width="2"/>
+  <text x="536" y="214" font-family="Noto Sans KR, sans-serif" font-size="17" font-weight="700" fill="#3b4a40">② 궤도를 정밀 관측</text>
+  <text x="536" y="242" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#3b4a40">타원이 도는 모습을 본다</text>
+
+  <polygon points="640,272 660,272 650,286" fill="#7d9a82"/>
+
+  <rect x="520" y="288" width="260" height="84" rx="10" fill="#7d9a82"/>
+  <text x="536" y="318" font-family="Noto Sans KR, sans-serif" font-size="17" font-weight="700" fill="#f7f4ec">③ 예측과 어긋나면</text>
+  <text x="536" y="346" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#f7f4ec">중력 이론의 빈틈 단서</text>
+
+  <text x="780" y="424" font-family="Noto Sans KR, sans-serif" font-size="16" fill="#8a9a8e" text-anchor="end">개념도 · 실제 크기 아님</text>
+</svg>
